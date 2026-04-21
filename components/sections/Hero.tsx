@@ -53,7 +53,7 @@ export function Hero() {
         <div ref={imgRef} className="w-full max-w-[360px] sm:max-w-[420px]">
           <Image
             src="/images/hero.svg"
-            alt="iPhone showcasing iOS apps"
+            alt="iPhone showing Crunchr — Best Mobile App, AU Web Awards 2023"
             width={480}
             height={580}
             priority

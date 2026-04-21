@@ -33,6 +33,8 @@ const CountriesIllustration: React.FC<{ active: boolean }> = ({ active }) => (
       [148, 68, 'AU'],
       [132, 105, 'SA'],
       [88, 110, 'IQ'],
+      [165, 100, 'AE'],
+      [70, 52, 'DK'],
     ].map(([cx, cy, label], i) => (
       <g key={label as string}>
         <circle

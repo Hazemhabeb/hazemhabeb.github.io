@@ -1,8 +1,12 @@
-# hazemhabeb.github.io
+# Hazem Habeb — iOS Engineer
 
-Personal portfolio — Hazem Habeb, Senior iOS Engineer.
+Senior iOS engineer · 8+ years · 20+ apps shipped across 6 countries.
 
-Built with Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · GSAP · Lenis · Embla Carousel.
+**Live site:** https://hazemhabeb.github.io
+
+## Tech stack
+
+Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · GSAP · Lenis · Embla Carousel
 
 ## Run locally
 
@@ -19,9 +23,9 @@ npm run build
 # Static export → /out
 ```
 
-## Deploy (GitHub Pages)
+## Deploy
 
-Push to `main`. The Actions workflow builds and deploys automatically.
+Push to `main`. The GitHub Actions workflow builds and deploys to GitHub Pages automatically.
 
 **One-time setup:**
 1. GitHub → Settings → Pages
@@ -32,10 +36,6 @@ Push to `main`. The Actions workflow builds and deploys automatically.
 
 Uncomment `public/CNAME`, add your domain, and update `metadataBase` in `app/layout.tsx`.
 
-## Add real app icons
+## Screenshots
 
-Drop 512×512px PNGs into `/public/images/projects/` named `crunchr.png`, `manwalk.png`, etc., then update `Projects.tsx` to use `<Image>` instead of the letter placeholder.
-
-## Add real OG image
-
-Replace `/public/og.png` with a 1200×630 PNG. A simple dark card with "Hazem Habeb · iOS Engineer" works well.
+The hero shows an iPhone mockup at `public/images/hero.svg`. See `TODO.md` for instructions on replacing it with a real Crunchr screenshot.

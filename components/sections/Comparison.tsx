@@ -1,15 +1,15 @@
 'use client'
 
-import { Check, X } from 'lucide-react'
+import { Check } from 'lucide-react'
 import { Reveal } from '@/components/ui/Reveal'
 import { useI18n } from '@/lib/i18n'
 import { cn } from '@/lib/utils'
 
 const ITEMS = [
   { key: 'cmp.i.speed',      freelance: true,  fulltime: false },
-  { key: 'cmp.i.specialist', freelance: true,  fulltime: true  },
+  { key: 'cmp.i.specialist', freelance: true,  fulltime: false },
   { key: 'cmp.i.nooverhead', freelance: true,  fulltime: false },
-  { key: 'cmp.i.bilingual',  freelance: true,  fulltime: true  },
+  { key: 'cmp.i.bilingual',  freelance: true,  fulltime: false },
   { key: 'cmp.i.flexible',   freelance: true,  fulltime: false },
   { key: 'cmp.i.fixed',      freelance: false, fulltime: true  },
   { key: 'cmp.i.longterm',   freelance: false, fulltime: true  },
@@ -43,7 +43,7 @@ function ComparisonCard({ titleKey, priceKey, isFreelance }: CardProps) {
               {included ? (
                 <Check size={14} className="text-[#30D158] shrink-0" aria-label="Included" />
               ) : (
-                <X size={14} className="text-[#D2D2D7] shrink-0" aria-label="Not included" />
+                <span className="w-[14px] text-center text-[#B0B0B5] text-sm leading-none shrink-0 select-none" aria-label="Not included">&mdash;</span>
               )}
               <span className={included ? 'text-[#1D1D1F]' : 'text-[#B0B0B5]'}>
                 {t(key)}

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://hazemhabeb.github.io'),
   title: 'Hazem Habeb — iOS Engineer',
   description:
-    'Freelance iOS engineer crafting native Swift and SwiftUI apps. Shipping to Egypt, Australia, Saudi Arabia, and Iraq.',
+    'Freelance iOS engineer crafting native Swift and SwiftUI apps. Shipping to Egypt, Australia, Saudi Arabia, Iraq, the UAE, and Denmark.',
   keywords: [
     'iOS Engineer',
     'Swift',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: 'https://hazemhabeb.github.io',
     title: 'Hazem Habeb — iOS Engineer',
     description:
-      'Freelance iOS engineer crafting native Swift and SwiftUI apps. Shipping to Egypt, Australia, Saudi Arabia, and Iraq.',
+      'Freelance iOS engineer crafting native Swift and SwiftUI apps. Shipping to Egypt, Australia, Saudi Arabia, Iraq, the UAE, and Denmark.',
     siteName: 'Hazem Habeb',
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Hazem Habeb — iOS Engineer' }],
   },

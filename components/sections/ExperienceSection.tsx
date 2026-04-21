@@ -11,9 +11,12 @@ interface Role {
 }
 
 const ROLES: Role[] = [
-  { titleKey: 'exp.role1.title', companyKey: 'exp.role1.company', periodKey: 'exp.role1.period', bullets: ['exp.role1.b1', 'exp.role1.b2', 'exp.role1.b3', 'exp.role1.b4'] },
-  { titleKey: 'exp.role2.title', companyKey: 'exp.role2.company', periodKey: 'exp.role2.period', bullets: ['exp.role2.b1', 'exp.role2.b2', 'exp.role2.b3', 'exp.role2.b4'] },
+  { titleKey: 'exp.role1.title', companyKey: 'exp.role1.company', periodKey: 'exp.role1.period', bullets: ['exp.role1.b1', 'exp.role1.b2', 'exp.role1.b3'] },
+  { titleKey: 'exp.role2.title', companyKey: 'exp.role2.company', periodKey: 'exp.role2.period', bullets: ['exp.role2.b1', 'exp.role2.b2', 'exp.role2.b3'] },
   { titleKey: 'exp.role3.title', companyKey: 'exp.role3.company', periodKey: 'exp.role3.period', bullets: ['exp.role3.b1', 'exp.role3.b2', 'exp.role3.b3'] },
+  { titleKey: 'exp.role4.title', companyKey: 'exp.role4.company', periodKey: 'exp.role4.period', bullets: ['exp.role4.b1', 'exp.role4.b2', 'exp.role4.b3'] },
+  { titleKey: 'exp.role5.title', companyKey: 'exp.role5.company', periodKey: 'exp.role5.period', bullets: ['exp.role5.b1', 'exp.role5.b2', 'exp.role5.b3'] },
+  { titleKey: 'exp.role6.title', companyKey: 'exp.role6.company', periodKey: 'exp.role6.period', bullets: ['exp.role6.b1', 'exp.role6.b2', 'exp.role6.b3'] },
 ]
 
 export function ExperienceSection() {
